@@ -1,0 +1,43 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "apa-writing-style",
+  "owner": {
+    "name": "Daniel Freire",
+    "email": "20461343+danielfreire-dev@users.noreply.github.com"
+  },
+  "metadata": {
+    "description": "APA 7th Edition writing, formatting, bias-free language, citation, and research ethics skill for AI agents.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "apa-writing-style",
+      "description": "Comprehensive APA 7th Edition style guide skill covering manuscript structure, student and professional title pages, abstracts, 5-level headings, in-text citations, reference lists, DOIs/URLs, tables and figures, bias-free language, and research/publication ethics.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Daniel Freire",
+        "email": "20461343+danielfreire-dev@users.noreply.github.com"
+      },
+      "homepage": "https://github.com/danielfreire-dev/APA-Writing-Style",
+      "repository": "https://github.com/danielfreire-dev/APA-Writing-Style",
+      "license": "Apache-2.0",
+      "keywords": [
+        "apa",
+        "apa-7",
+        "apa-7th-edition",
+        "academic-writing",
+        "citations",
+        "references",
+        "bias-free-language",
+        "research-ethics",
+        "style-guide"
+      ],
+      "category": "productivity",
+      "source": "./",
+      "strict": true,
+      "skills": [
+        "./skills/apa-writing-style"
+      ]
+    }
+  ]
+}
