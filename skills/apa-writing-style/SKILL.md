@@ -52,7 +52,7 @@ Output concrete revisions or apply edits directly to the manuscript.
 
 - **3+ Authors In-Text:** Use `et al.` from the **very first** citation: `(Lee et al., 2019)` / `Lee et al. (2019)`. (Do not list all authors on first mention—that was APA 6th.)
 - **Reference Authors (20 vs. 21+):** List up to **20 authors** (`&` before the 20th). For **21+ authors**, list the first 19, then `. . .`, then the final author (no `&`).
-- **DOIs & URLs:** Always format DOIs as `https://doi.org/10.0000/example`. Never write `doi:10...` or `"Retrieved from"` (unless a retrieval date is required for an unarchived, continuously changing source). No trailing period after a DOI or URL.
+- **DOIs & URLs:** Always format DOIs as full HTTPS links using the `doi.org` resolver prefix (see [citations-and-references.md](./references/citations-and-references.md)). Never write legacy `doi:` prefixes or `"Retrieved from"` (unless a retrieval date is required for an unarchived, continuously changing source). No trailing period after a DOI or URL.
 - **Title Casing:** **Title Case** in paper titles, headings (Levels 1–5), journal titles, and table/figure titles. **Sentence case** for article, chapter, book, report, and webpage titles in the References list.
 - **Quotations:** `< 40 words` in `"double quotes"` (`"..." (Author, 2020, p. 12).`); `≥ 40 words` as an indented block quote with no quotation marks and the period *before* `(Author, 2020, p. 12)`.
 - **Leading Zeros in Statistics:** Omit before decimals for statistics bounded by ±1 (*p* = .034, *r* = .51, α = .84); include when values can exceed 1 (*M* = 0.72, *d* = 0.45).
