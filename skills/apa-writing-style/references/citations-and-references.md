@@ -108,7 +108,7 @@ APA 7th uses the **author–date** system. Every in-text citation (except person
 - **Bracketed Descriptions:** Add `[Description]` in plain text (capitalized first word, inside brackets before the period) for nonstandard works (`[Computer software]`, `[Data set]`, `[Video]`, `[Film]`, `[Doctoral dissertation, University Name]`, `[Mobile app]`, `[Press release]`).
 
 ### 4. Source Element (DOIs & URLs)
-- **DOIs:** Include whenever available, formatted as a full `https://doi.org/` hyperlink (`https://doi.org/10.xxxx/xxxxx`). Do **not** use `doi:` or `dx.doi.org` prefixes, and do **not** put a period after a DOI or URL.
+- **DOIs:** Include whenever available, formatted as a full `https://doi.org/` hyperlink (`https://doi.org/10.0000/example`). Do **not** use `doi:` or `dx.doi.org` prefixes, and do **not** put a period after a DOI or URL.
 - **URLs:** When no DOI exists for an online work, provide a direct, persistent `https://` URL. Do **not** include `"Retrieved from"` unless a retrieval date is required. For works retrieved from standard academic subscription databases (e.g., PsycINFO, ProQuest, EBSCO) without a DOI, omit the database URL.
 
 ---
@@ -116,18 +116,18 @@ APA 7th uses the **author–date** system. Every in-text citation (except person
 ## 5. Source-Type Templates and Examples
 
 ### Journal Article (with DOI)
-`Author, A. A., & Author, B. B. (Year). Title of article: Subtitle. *Journal Title*, *volume*(issue), page–page. https://doi.org/xxxxx`
+`Author, A. A., & Author, B. B. (Year). Title of article: Subtitle. *Journal Title*, *volume*(issue), page–page. https://doi.org/10.0000/example`
 > Johnson, M. S., & Miller, P. L. (2018). The impact of technology on education. *Journal of Educational Technology*, *25*(3), 123–145. https://doi.org/10.1234/jet.2018.25.3.123
 
 ### Journal Article (21+ Authors)
 > Kalnay, E., Kanamitsu, M., Kistler, R., Collins, W., Deaven, D., Gandin, L., Iredell, M., Saha, S., White, G., Woollen, J., Zhu, Y., Chelliah, M., Ebisuzaki, W., Higgins, W., Janowiak, J., Mo, K. C., Ropelewski, C., Wang, J., Leetmaa, A., . . . Joseph, D. (1996). The NCEP/NCAR 40-year reanalysis project. *Bulletin of the American Meteorological Society*, *77*(3), 437–471. https://doi.org/10.1175/1520-0477(1996)077<0437:TNYRP>2.0.CO;2
 
 ### Authored Book (Print or E-Book)
-`Author, A. A. (Year). *Title of book: Subtitle* (Xth ed.). Publisher. https://doi.org/xxxxx` *(omit DOI/URL for print)*
+`Author, A. A. (Year). *Title of book: Subtitle* (Xth ed.). Publisher. https://doi.org/10.0000/example` *(omit DOI/URL for print)*
 > Smith, J. A. (2010). *The art of writing: A comprehensive academic guide*. Academic Press.
 
 ### Chapter in an Edited Book
-`Author, A. A., & Author, B. B. (Year). Title of chapter. In E. E. Editor & F. F. Editor (Eds.), *Title of edited book* (pp. xx–xx). Publisher. https://doi.org/xxxxx`
+`Author, A. A., & Author, B. B. (Year). Title of chapter. In E. E. Editor & F. F. Editor (Eds.), *Title of edited book* (pp. xx–xx). Publisher. https://doi.org/10.0000/example`
 > Mazziotta, J. C., Toga, A. W., & Friston, K. J. (2000). Experimental design and statistical issues. In J. C. Mazziotta & A. W. Toga (Eds.), *Brain mapping: The systems* (pp. 33–58). Academic Press.
 
 ### Webpage or Online Document
@@ -140,10 +140,10 @@ APA 7th uses the **author–date** system. Every in-text citation (except person
 
 ### Social Media Post
 `Author, A. A. [@username]. (Year, Month Day). *First 20 words of post* [Description if media attached]. Platform Name. https://...`
-> Johnson, P. [@pjohnson]. (2023, March 10). *Excited to announce my new book! #BookRelease* [Post]. X. https://x.com/pjohnson/status/xxxxxx
+> Johnson, P. [@pjohnson]. (2023, March 10). *Excited to announce my new book! #BookRelease* [Post]. X. https://x.com/pjohnson/status/1234567890
 
 ### Conference Proceedings
-`Author, A. A., Author, B. B., & Author, C. C. (Year). Title of paper. In E. E. Editor (Ed.), *Title of proceedings* (pp. xx–xx). Publisher. https://doi.org/xxxxx`
+`Author, A. A., Author, B. B., & Author, C. C. (Year). Title of paper. In E. E. Editor (Ed.), *Title of proceedings* (pp. xx–xx). Publisher. https://doi.org/10.0000/example`
 > Lee, H., Smith, R., & Taylor, M. (2019). Educational innovations in the digital era. In S. Johnson (Ed.), *Proceedings of the International Conference on Education Innovations* (pp. 45–56). Academic Press.
 
 ### Software and Datasets

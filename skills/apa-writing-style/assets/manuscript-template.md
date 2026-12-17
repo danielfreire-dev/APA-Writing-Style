@@ -39,7 +39,7 @@ Author One<sup>1</sup> and Author Two<sup>2</sup>
 
 Author One (ORCID iD) is now at...
 We have no known conflict of interest to disclose.
-Correspondence concerning this article should be addressed to Author One, Email: name@institution.edu
+Correspondence concerning this article should be addressed to Author One, Department of Psychology, University One.
 
 </div>
 
@@ -107,6 +107,6 @@ Interpret findings relative to hypotheses and prior research, discuss theoretica
 
 Author, A. A. (2022). *Book title in sentence case* (2nd ed.). Academic Press.
 
-Author, B. B., & Coauthor, C. C. (2024). Article title in sentence case: Subtitle also in sentence case. *Journal Title in Title Case*, *18*(2), 45–62. https://doi.org/10.xxxx/xxxxx
+Author, B. B., & Coauthor, C. C. (2024). Article title in sentence case: Subtitle also in sentence case. *Journal Title in Title Case*, *18*(2), 45–62. https://doi.org/10.0000/journal.example
 
 Lead, D. D., Second, E. E., & Third, F. F. (2023). *Webpage title in sentence case*. Organization Name. https://example.org/resource

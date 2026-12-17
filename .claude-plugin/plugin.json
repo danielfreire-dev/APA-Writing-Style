@@ -3,8 +3,7 @@
   "version": "1.0.0",
   "description": "Comprehensive APA 7th Edition style guide skill covering manuscript structure, student and professional title pages, abstracts, 5-level headings, in-text citations, reference lists, DOIs/URLs, tables and figures, bias-free language, and research/publication ethics.",
   "author": {
-    "name": "Daniel Freire",
-    "email": "20461343+danielfreire-dev@users.noreply.github.com"
+    "name": "Daniel Freire"
   },
   "homepage": "https://github.com/danielfreire-dev/APA-Writing-Style",
   "repository": "https://github.com/danielfreire-dev/APA-Writing-Style",

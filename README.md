@@ -10,7 +10,6 @@ An [Agent Skills](https://agentskills.io) and [Claude Code Plugin Marketplace](h
 - **Bias-Free & Inclusive Language:** Singular `they`, racial/ethnic/Indigenous capitalization, person-first and community-preferred disability phrasing, age-neutral descriptions, and LGBTQ+ affirming language.
 - **Tables, Figures & Data Reporting:** Borderless-vertical APA tables, table/figure notes (`Note.`, superscript `a`, `*p < .05`), figure production specs, statistical symbols, effect sizes + 95% CIs, and leading-zero rules.
 - **Ethics & Publication Practices:** Plagiarism/self-plagiarism rules, copyright & Fair Use, IRB/informed consent, CRediT contributor roles, masked review, predatory journal checks, and Response to Reviewers workflows.
-- **Automated Linter (`validate_apa.py`):** Zero-dependency Python checker for Markdown/text drafts.
 
 ## Installation
 
@@ -41,6 +40,7 @@ Copy `skills/apa-writing-style/` into your agent's skills directory:
 ```text
 .
 ├── .claude-plugin/
+│   ├── icon.png                                 # 1024x1024 plugin directory icon
 │   ├── marketplace.json                         # Claude Marketplace catalog
 │   └── plugin.json                              # Claude Code plugin manifest
 ├── skills/
@@ -48,25 +48,15 @@ Copy `skills/apa-writing-style/` into your agent's skills directory:
 │       ├── SKILL.md                             # Main skill instructions & workflows
 │       ├── assets/
 │       │   └── manuscript-template.md           # Starter APA 7th Markdown template
-│       ├── references/
-│       │   ├── bias-free-language.md
-│       │   ├── citations-and-references.md
-│       │   ├── ethics-publication-and-genres.md
-│       │   ├── manuscript-and-formatting.md
-│       │   ├── tables-figures-and-data.md
-│       │   └── writing-style-and-grammar.md
-│       └── scripts/
-│           └── validate_apa.py                  # Deterministic APA 7th Markdown linter
+│       └── references/
+│           ├── bias-free-language.md
+│           ├── citations-and-references.md
+│           ├── ethics-publication-and-genres.md
+│           ├── manuscript-and-formatting.md
+│           ├── tables-figures-and-data.md
+│           └── writing-style-and-grammar.md
 ├── LICENSE                                      # Apache-2.0
 └── README.md
-```
-
-## Validating a Draft Locally
-
-```bash
-python3 skills/apa-writing-style/scripts/validate_apa.py path/to/manuscript.md
-# JSON output or strict non-zero exit on warnings:
-python3 skills/apa-writing-style/scripts/validate_apa.py path/to/manuscript.md --json --strict
 ```
 
 ## License
