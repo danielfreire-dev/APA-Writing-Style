@@ -28,19 +28,13 @@ npx skills add danielfreire-dev/APA-Writing-Style
 
 ### Manual Installation
 
-Copy `skills/apa-writing-style/` into your agent's skills directory:
-
-- **Project-scoped (Agent Skills / Antigravity / Codex):** `.agents/skills/apa-writing-style/`
-- **Project-scoped (Claude Code):** `.claude/skills/apa-writing-style/`
-- **Global (Claude Code):** `~/.claude/skills/apa-writing-style/`
-- **Global (Agent Skills):** `~/.agents/skills/apa-writing-style/`
+Copy `skills/apa-writing-style/` into your project or global skills folder (for example, `.agents/skills/apa-writing-style/` or `.claude/skills/apa-writing-style/` inside a workspace).
 
 ## Repository Structure
 
 ```text
 .
 ├── .claude-plugin/
-│   ├── icon.png                                 # 1024x1024 plugin directory icon
 │   ├── marketplace.json                         # Claude Marketplace catalog
 │   └── plugin.json                              # Claude Code plugin manifest
 ├── skills/
