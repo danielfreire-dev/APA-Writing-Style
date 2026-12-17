@@ -11,25 +11,6 @@ An [Agent Skills](https://agentskills.io) and [Claude Code Plugin Marketplace](h
 - **Tables, Figures & Data Reporting:** Borderless-vertical APA tables, table/figure notes (`Note.`, superscript `a`, `*p < .05`), figure production specs, statistical symbols, effect sizes + 95% CIs, and leading-zero rules.
 - **Ethics & Publication Practices:** Plagiarism/self-plagiarism rules, copyright & Fair Use, IRB/informed consent, CRediT contributor roles, masked review, predatory journal checks, and Response to Reviewers workflows.
 
-## Installation
-
-### Claude Code (Marketplace & Plugin)
-
-```text
-/plugin marketplace add danielfreire-dev/APA-Writing-Style
-/plugin install apa-writing-style@apa-writing-style
-```
-
-### Skills CLI (`skills.sh` — Claude Code, Cursor, Codex, Antigravity, Gemini CLI, etc.)
-
-```bash
-npx skills add danielfreire-dev/APA-Writing-Style
-```
-
-### Manual Installation
-
-Copy `skills/apa-writing-style/` into your project or global skills folder (for example, `.agents/skills/apa-writing-style/` or `.claude/skills/apa-writing-style/` inside a workspace).
-
 ## Repository Structure
 
 ```text
