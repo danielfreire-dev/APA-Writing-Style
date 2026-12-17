@@ -31,9 +31,9 @@ Three ordered note types (omit any not used):
 ### Placement, Quality, and File Naming
 - **Placement:** Embed near the first text reference (call out as `Figure 1`, `Figure 2`, etc.).
 - **Production Quality (Journal Submissions):**
-  - Provide separate native editable files for charts/graphs (e.g., `.xlsx`, vector `.svg`/`.eps`) alongside the manuscript.
-  - Photographic images: JPEG or PNG at **≥ 300 PPI**; avoid blurry/pixelated graphics or unrequested TIFFs where journals specify JPEG.
-  - Naming convention: `AuthorLastNameFigX.ext` (e.g., `SmithFig1.xlsx`, `SmithFig2.jpg`).
+  - Provide separate native editable files for charts/graphs (such as spreadsheet workbooks or editable vector graphics) alongside the manuscript.
+  - Photographic images: high-resolution JPEG or PNG at **≥ 300 PPI**; avoid blurry/pixelated graphics or unrequested TIFFs where journals specify JPEG.
+  - Naming convention: `AuthorLastNameFigX` plus the appropriate file extension (for example, `SmithFig1` for a chart source file or `SmithFig2` for a photographic figure).
 
 ### Figure Components (APA 7th Standard)
 1. **Figure Number:** `Figure 1` — flush left, **bold**.
